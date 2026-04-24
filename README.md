@@ -1,5 +1,5 @@
 # MixMIL
-This repository contains the implementation of the MixMIL method proposed that I proposed in 
+This repository contains the implementation of the MixMIL method proposed that I proposed in my bachelor's thesis **link**
 
 To run the **MixMIL** model, this repository depends on the **[torchmil](https://github.com/Franblueee/torchmil)** library, which provides implementations of Multiple Instance Learning (MIL) models in PyTorch.\\
 
